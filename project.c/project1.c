@@ -5,7 +5,7 @@ int main(){
     int a;
    srand(time(0));
    int random=rand()%1000 +1;
-   printf("enter a number baguwa\n");
+   printf("enter a number moti\n");
    scanf("%d",&a);
   
     while(a != random){
@@ -18,9 +18,9 @@ int main(){
        
         else if(a>random)
         {
-            printf("shorter than that baguwa :)\n");
+            printf("shorter than that moti :)\n");
         }
-        printf("enter another number baguwa:)\n");
+        printf("enter another number moti:)\n");
         scanf("%d",&a);
     }
      printf("good boi\n");
